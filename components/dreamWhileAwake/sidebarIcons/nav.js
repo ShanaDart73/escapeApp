@@ -8,6 +8,7 @@ const Nav = () => {
 		{ name: "Chapter Two", link: "/dreamWhileAwake/chapters/2", id: 2 },
 		{ name: "Chapter Three", link: "/dreamWhileAwake/chapters/3", id: 3 },
 		{ name: "Chapter Four", link: "/dreamWhileAwake/chapters/4", id: 4 },
+		{ name: "Chapter Five", link: "/dreamWhileAwake/chapters/5", id: 5 },
 	]
 
 	return (
