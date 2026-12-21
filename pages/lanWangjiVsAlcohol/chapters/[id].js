@@ -3,6 +3,7 @@ import Head from 'next/head'
 import { getAllChapters, getAllChapIds } from '../../../lib/lanWangJiVsAlcohol/allDataArrays'
 //import { deserialize } from 'react-serialize'
 import Icons from '../../../components/lanWangjiVsAlcohol/sidebarIcons/icons'
+import Snowfall from "../../../components/snowfall";
 
 const pageTitle = "escape"
 
@@ -45,12 +46,14 @@ const DynamicsPages = ({ data }) => {
 						{data.header}
 					</h1>
 					<div className="hidden md:flex col-span-4 lg:col-span-3 row-span-11 sticky top-14">
+						<Snowfall />
 						<img className="object-cover w-full" src={data.leftImg} alt="Picture" />
 					</div>
 					<div className="col-span-10 md:col-span-7 lg:col-span-5 row-span-10 font-canvas-font-title text-justify pl-4 pr-2 lg:pr-4 overflow-y-scroll">
 						<div dangerouslySetInnerHTML={{__html: data.content}} />
 					</div>
 					<div className="hidden lg:flex col-span-3 row-span-11 sticky top-14">
+						<Snowfall />
 						<img className="object-cover w-full" src={data.rightImg} alt="Picture" />
 					</div>
 					<div className="flex flex-col items-center col-span-2 md:col-span-1 row-span-11 sticky top-14">
