@@ -32,7 +32,7 @@ export default function Snowfall() {
 	}, []);
 
 	return (
-		<div className="r"
+		<div className=""
 		     aria-hidden="true"
 		>
 			{flakes.map((flake) => (
