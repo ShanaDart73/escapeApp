@@ -32,13 +32,14 @@ const Sound = () => {
 		{ name: <MyAudio sound="/audio/weiying.mp3" name="Wèi Yīng" />, id: 25 },
 		{ name: <MyAudio sound="/audio/wenyuan.mp3" name="Wēn Yuàn" />, id: 26 },
 		{ name: <MyAudio sound="/audio/xiangege.mp3" name="Xiàn-gēge" />, id: 27 },
-		{ name: <MyAudio sound="/audio/xiongzhang.mp3" name="Xiōng-zhǎng" />, id: 28 },
-		{ name: <MyAudio sound="/audio/yilinglaozu.mp3" name="Yílíng Lǎozǔ" />, id: 29 },
-		{ name: <MyAudio sound="/audio/yinhufu.mp3" name="Yīn-Hǔfú" />, id: 30 },
-		{ name: <MyAudio sound="/audio/youqiangege.mp3" name="Yǒuqián-gēge" />, id: 31 },
-		{ name: <MyAudio sound="/audio/yunshenbuzhichu.mp3" name="Yúnshēn Bùzhīchù" />, id: 32 },
-		{ name: <MyAudio sound="/audio/zewujun.mp3" name="Zéwú-Jūn" />, id: 33 },
-		{ name: <MyAudio sound="/audio/zidian.mp3" name="Zǐdiàn" />, id: 34 },
+		{ name: <MyAudio sound="/audio/xiaoguban.mp3" name="Xiǎo-gǔbǎn" />, id: 28 },
+		{ name: <MyAudio sound="/audio/xiongzhang.mp3" name="Xiōng-zhǎng" />, id: 29 },
+		{ name: <MyAudio sound="/audio/yilinglaozu.mp3" name="Yílíng Lǎozǔ" />, id: 30 },
+		{ name: <MyAudio sound="/audio/yinhufu.mp3" name="Yīn-Hǔfú" />, id: 31 },
+		{ name: <MyAudio sound="/audio/youqiangege.mp3" name="Yǒuqián-gēge" />, id: 32 },
+		{ name: <MyAudio sound="/audio/yunshenbuzhichu.mp3" name="Yúnshēn Bùzhīchù" />, id: 33 },
+		{ name: <MyAudio sound="/audio/zewujun.mp3" name="Zéwú-Jūn" />, id: 34 },
+		{ name: <MyAudio sound="/audio/zidian.mp3" name="Zǐdiàn" />, id: 35 },
 	]
 
 	return (
